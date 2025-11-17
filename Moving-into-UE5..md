@@ -1,0 +1,2 @@
+I headed into Unreal and started blocking out the basics of my level getting the capture points and fight arenas down.
+<img src="https://github.com/user-attachments/assets/71f911ba-fd7f-4b73-90ef-a128e18a0a8c" width="500">
