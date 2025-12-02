@@ -5,3 +5,7 @@ The Game Dev Cave (2024) Making a Destructible Mesh in Unreal Engine, YouTube. A
 Epic Games (2014) Content examples sample project for Unreal engine | Unreal engine 5.7 documentation | epic developer community, Epic Games. Available at: https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine (Accessed: 30 November 2025). 
 
 Epic Games (2014a) Content examples | FAB, Fab. Available at: https://www.fab.com/listings/4d251261-d98c-48e2-baee-8f4e47c67091 (Accessed: 30 November 2025). 
+
+Astaraa (2023) Lyra: Team-based Spawn Points | Community tutorial, Epic Games. Available at: https://dev.epicgames.com/community/learning/tutorials/XjBe/unreal-engine-lyra-team-based-spawn-points (Accessed: 02 December 2025). 
+
+Astaraa (2024) Community tutorial: Lyra: Team-based Spawn Points, Epic Developer Community Forums. Available at: https://forums.unrealengine.com/t/community-tutorial-lyra-team-based-spawn-points/1316160/7?u=astaraa (Accessed: 02 December 2025). 
