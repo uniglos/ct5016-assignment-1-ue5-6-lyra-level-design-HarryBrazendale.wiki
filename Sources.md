@@ -8,6 +8,6 @@ Epic Games (2014) Content examples | FAB, Fab. Available at: https://www.fab.com
 
 Astaraa (2023) Lyra: Team-based Spawn Points | Community tutorial, Epic Games. Available at: https://dev.epicgames.com/community/learning/tutorials/XjBe/unreal-engine-lyra-team-based-spawn-points (Accessed: 02 December 2025). 
 
-Astaraa (2024) Community tutorial: Lyra: Team-based Spawn Points, Epic Developer Community Forums. Available at: https://forums.unrealengine.com/t/community-tutorial-lyra-team-based-spawn-points/1316160/7?u=astaraa (Accessed: 02 December 2025). 
+Astaraa (2023) Community tutorial: Lyra: Team-based Spawn Points, Epic Developer Community Forums. Available at: https://forums.unrealengine.com/t/community-tutorial-lyra-team-based-spawn-points/1316160/7?u=astaraa (Accessed: 02 December 2025). 
 
 Afoot Games (2022) UE5 Lyra - How to: Grenade and Rocket Launchers, YouTube. Available at: https://www.youtube.com/watch?v=ZFrd4XdML_E&t (Accessed: 02 December 2025). 
