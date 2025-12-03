@@ -26,3 +26,4 @@
 * [Spawn Cover, Lights and Spawn Recognition.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/10.-Spawn-Cover,-Lights-and-Spawn-Recognition)
 * [Grenade Launcher.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/11.-Grenade-Launcher)
 * [Wiki Setup.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/12.-Wiki-Setup)
+* [Closing Thoughts.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/13.-Closing-thoughts)
