@@ -1,3 +1,4 @@
+<img src="https://github.com/user-attachments/assets/00d2dfc4-aa47-463d-a052-b8d22b9449a3" width="2000">
 # Planning
 * [Initial concepts and plans.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/1.-Initial-concepts-and-plans.)
 * [Node Maps!](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/2.-Node-Maps!)
