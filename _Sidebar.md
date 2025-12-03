@@ -1,6 +1,7 @@
 <img src="https://github.com/user-attachments/assets/3290e209-0636-479b-abbc-aeafe92e6d14" width="2000">
 
 **[Home](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki)**
+[**Sources**](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/Sources)
 
 # Planning
 * [Initial concepts and plans.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/1.-Initial-concepts-and-plans.)
@@ -25,6 +26,3 @@
 * [Spawn Cover, Lights and Spawn Recognition.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/10.-Spawn-Cover,-Lights-and-Spawn-Recognition)
 * [Grenade Launcher.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/11.-Grenade-Launcher)
 * [Closing Thoughts.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/12.-Closing-Thoughts)
-
-
-[**Sources**](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/Sources)
