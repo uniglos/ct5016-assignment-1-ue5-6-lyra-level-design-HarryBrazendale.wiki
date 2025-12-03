@@ -1,4 +1,7 @@
-<img src="https://github.com/user-attachments/assets/a89b0f4e-2062-4a5b-9ea0-665c60a406ab" width="2000">
+# <img src="https://github.com/user-attachments/assets/3290e209-0636-479b-abbc-aeafe92e6d14" width="2000">
+
+* **[Home](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki)**
+* [**Sources**](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/Sources)
 
 # Planning
 * [Initial concepts and plans.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/1.-Initial-concepts-and-plans.)
@@ -11,18 +14,15 @@
 
 # Post-Playtest 1
 * [The First Playtest.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.-The-first-playtest.)
-* [Centrepiece and More Materials](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.1.-Centrepiece-and-more-Materials)
-* [Spawns and Recognition](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.2.-Spawns-and-Recognition)
-* [Cubby Cover](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.3.-Cubby-Cover)
-* [More Weapons](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.4.-More-Weapons)
-* [Working Chaos](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/7.-Working-Chaos)
+* [Centrepiece and More Materials.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.1.-Centrepiece-and-more-Materials)
+* [Spawns and Recognition.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.2.-Spawns-and-Recognition)
+* [Cubby Cover.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.3.-Cubby-Cover)
+* [More Weapons.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/6.4.-More-Weapons)
+* [Working Chaos.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/7.-Working-Chaos)
 
 # Post-Playtest 2
 * [The Second Playtest.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/8.-The-Second-Playtest.)
-* [More Bots and Fixed Spawns](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/9.-More-Bots-and-Fixed-Spawns)
-* [Spawn Cover, Lights and Spawn Recognition](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/10.-Spawn-Cover,-Lights-and-Spawn-Recognition)
-* [Grenade Launcher](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/11.-Grenade-Launcher)
-* [Closing Thoughts](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/12.-Closing-Thoughts)
-
-
-[**Sources**](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/Sources)
+* [More Bots and Fixed Spawns.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/9.-More-Bots-and-Fixed-Spawns)
+* [Spawn Cover, Lights and Spawn Recognition.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/10.-Spawn-Cover,-Lights-and-Spawn-Recognition)
+* [Grenade Launcher.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/11.-Grenade-Launcher)
+* [Closing Thoughts.](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-HarryBrazendale/wiki/12.-Closing-Thoughts)
