@@ -11,3 +11,7 @@ Astaraa (2023) Lyra: Team-based Spawn Points | Community tutorial, Epic Games. A
 Astaraa (2023) Community tutorial: Lyra: Team-based Spawn Points, Epic Developer Community Forums. Available at: https://forums.unrealengine.com/t/community-tutorial-lyra-team-based-spawn-points/1316160/7?u=astaraa (Accessed: 02 December 2025). 
 
 Afoot Games (2022) UE5 Lyra - How to: Grenade and Rocket Launchers, YouTube. Available at: https://www.youtube.com/watch?v=ZFrd4XdML_E&t (Accessed: 02 December 2025). 
+
+Kremers, R. (2010) Level design concept, theory, and Practice. Natick, MA: A K Peters, Ltd. 
+
+Sylvester, T. (2013) Designing games: A guide to engineering experiences. Sebastopol, CA: O’Reilly Media. 
